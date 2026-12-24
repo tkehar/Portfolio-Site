@@ -530,51 +530,6 @@ body.about-page .container {
     border-radius: 16px;
 }
 
-.work-model {
-    height: auto;
-    cursor: grab;
-}
-.work-model:active { cursor: grabbing; }
-
-.model-loader {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-}
-
-.model-loader-ring {
-    width: 48px;
-    height: 48px;
-    animation: model-loader-spin 1.2s linear infinite;
-}
-
-.model-loader-ring circle {
-    fill: none;
-    stroke-width: 3;
-}
-
-.model-loader-track { stroke: #e5e5e5; }
-
-.model-loader-arc {
-    stroke: #000;
-    stroke-linecap: round;
-    stroke-dasharray: 100;
-    stroke-dashoffset: 92;
-    transition: stroke-dashoffset 0.2s ease;
-}
-
-@keyframes model-loader-spin {
-    to { transform: rotate(360deg); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .model-loader-ring { animation: none; }
-}
-
 .work-role {
     font-size: 28px;
     font-weight: 700;
@@ -590,8 +545,7 @@ body.about-page .container {
     gap: 20px;
 }
 
-.work-connect-label,
-.model-loader-label {
+.work-connect-label {
     font-size: 13px;
     font-weight: 700;
     line-height: 26px;
@@ -742,13 +696,9 @@ body.dark-mode .work-experience p {
     color: #b0b0b0;
 }
 
-body.dark-mode .work-connect-label,
-body.dark-mode .model-loader-label {
+body.dark-mode .work-connect-label {
     color: #aaa;
 }
-
-body.dark-mode .model-loader-track { stroke: #3a3a3a; }
-body.dark-mode .model-loader-arc { stroke: #fff; }
 
 body.dark-mode .work-connect img {
     filter: invert(1);
@@ -851,15 +801,6 @@ body.dark-mode .filter-menu li.active {
     display: flex;
     flex-direction: column;
     gap: 20px;
-}
-
-.home-model {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 702 / 683;
-    flex: 0 1 auto;
-    min-height: 140px;
 }
 
 .home-bio {
@@ -1037,7 +978,6 @@ body.dark-mode .skill-tag {
 .collage--pd .collage-title { --x: 517; --y: 276; }
 .tile--man { --x: 0; --y: 0; --w: 498; --h: 325; background: #3c27b4; }
 .tile--ss { --x: 518; --y: 7; --w: 226; --h: 226; background: #4b96ff; }
-.tile--vis { --x: 764; --y: 8; --w: 225; --h: 225; background: #000000; }
 .tile--oms { --x: 100; --y: 368; --w: 498; --h: 325; background: #4b96ff; }
 .tile--stms { --x: 618; --y: 368; --w: 325; --h: 325; background: #000000; }
 
@@ -1097,15 +1037,9 @@ body.dark-mode .tile-title {
         position: static;
         max-height: none;
         display: grid;
-        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-        grid-template-areas: "model role" "model bio";
-        column-gap: 32px;
+        grid-template-columns: minmax(0, 1fr);
         row-gap: 20px;
     }
-
-    .home-intro .work-role { grid-area: role; align-self: end; }
-    .home-model { grid-area: model; }
-    .home-bio { grid-area: bio; }
 
     .home-sections { gap: 24px; }
 }

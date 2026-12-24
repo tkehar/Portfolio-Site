@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="styles.css">
     <script src="config.js" defer></script>
     <script src="lightbox.js?v=3" defer></script>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
 </head>
 <body class="home-page">
     <script src="theme.js"></script>
@@ -39,25 +38,6 @@
             <div class="home-layout">
                 <aside class="home-intro">
                     <h1 class="work-role">Product &amp; Experience Designer</h1>
-                    <model-viewer class="home-model work-model"
-                        src="Assets/Bust.glb"
-                        alt="3D model of Talha Ahmed Kehar"
-                        camera-controls disable-zoom disable-pan
-                        touch-action="pan-y"
-                        interaction-prompt="none"
-                        environment-image="neutral"
-                        camera-orbit="calc(0deg + env(window-scroll-y) * 360deg) 80deg 80%"
-                        min-camera-orbit="auto 70deg auto"
-                        max-camera-orbit="auto 95deg auto">
-                        <div slot="poster" class="model-loader" role="status">
-                            <svg class="model-loader-ring" viewBox="0 0 48 48" aria-hidden="true">
-                                <circle class="model-loader-track" cx="24" cy="24" r="21"></circle>
-                                <circle class="model-loader-arc" cx="24" cy="24" r="21" pathLength="100"></circle>
-                            </svg>
-                            <span class="model-loader-label">Building Talha</span>
-                        </div>
-                        <div slot="progress-bar"></div>
-                    </model-viewer>
                     <p class="home-bio">Building experiences that empower users through automation, secure through decentralized data structures, and delight through play and novelty. Over six years of experience in taking B2C and B2B SaaS products from research to launch. I focus on creating measurable impact and am seeking jobs that prioritize people, systems, and processes.</p>
                 </aside>
 
@@ -71,10 +51,6 @@
                         <a class="tile tile--ss" href="SS" aria-label="Sellorate B2B Retailer App">
                             <span class="tile-media"><img src="Assets/SS/SS_Banner.png" alt=""></span>
                             <span class="tile-title">Sellorate B2B Retailer App</span>
-                        </a>
-                        <a class="tile tile--vis" href="Vissibl" aria-label="AI ISO Compliance Tool MVP">
-                            <span class="tile-media"><img src="Assets/VIS/VIS_Banner.png" alt=""></span>
-                            <span class="tile-title">AI ISO Compliance Tool MVP</span>
                         </a>
                         <a class="tile tile--oms tile--wide" href="OMS" aria-label="Sastaticket Order Management System">
                             <span class="tile-media"><img src="Assets/OMS/OMS_Banner.png" alt=""></span>
@@ -172,16 +148,10 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            const modelArc = document.querySelector('.model-loader-arc');
-            document.querySelector('.home-model').addEventListener('progress', e => {
-                modelArc.style.strokeDashoffset = 100 - 100 * Math.max(e.detail.totalProgress, 0.08);
-            });
-
             // Project taglines → hover skill tags (same source as project pages).
             const projectKeywords = {
                 MAN: '0→1 · AI product design · Speech-to-text · Journey mapping · Field service · MVP',
                 SS: 'Design system · Component library · B2B e-commerce · Mobile app · Rapid delivery · Design leadership',
-                Vissibl: 'AI · Compliance · Regulatory tech · Rapid ideation · B2B SaaS MVP',
                 OMS: 'Internal Tools · Legacy Redesign · User Research · Personas · Stakeholder Workshops · Heatmap Analysis · Information Hierarchy · Design System',
                 STMS: 'Market Segmentation · Quantitative Research · Survey Design · Data Analysis · Personas · Product Strategy',
                 EH: 'immersive installation · Real-time data visualisation · TouchDesigner · Projection mapping · Sound design',
