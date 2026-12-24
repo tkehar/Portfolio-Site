@@ -530,14 +530,6 @@ body.about-page .container {
     border-radius: 16px;
 }
 
-.work-role {
-    font-size: 28px;
-    font-weight: 700;
-    line-height: 36px;
-    letter-spacing: -0.5px;
-    margin: 0;
-}
-
 .work-connect {
     display: flex;
     align-items: center;
@@ -684,7 +676,6 @@ body.about-page .container {
     font-weight: 700;
 }
 
-body.dark-mode .work-role,
 body.dark-mode .work-statement-title,
 body.dark-mode .work-experience-title,
 body.dark-mode .filter-chip {
@@ -728,93 +719,138 @@ body.dark-mode .filter-menu li.active {
    tile, --cx/--cy/--cw/--ch per crop box, and --ix/--iy/--iw/--ih in % of the
    image's box. Everything scales with the collage width.
    ========================================================================== */
-.home-main {
-    --bar-pad: 10px;
-    --sticky-top: 64px;
-}
+body.home-page:not(.dark-mode) { --page-bg: #f8f6f4; }
 
 @media (prefers-reduced-motion: no-preference) {
     html:has(.home-page) { scroll-behavior: smooth; }
 }
 
-.home-bar {
-    position: sticky;
-    top: 0;
-    z-index: 20;
+.home-main {
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.home-hero {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding: var(--bar-pad) 0;
-    margin: calc(-1 * var(--bar-pad)) 0 calc(20px - var(--bar-pad));
-    background: var(--page-bg, #ffffff);
+    padding: 200px 0 0;
 }
 
-.home-social {
-    justify-content: flex-start;
-    flex-shrink: 0;
+.home-portrait {
+    width: 206px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
 }
 
-.home-sections {
-    display: flex;
-    gap: 40px;
-    min-width: 0;
-    overflow-x: auto;
-    scrollbar-width: none;
-}
-
-.home-sections a {
-    display: inline-flex;
-    flex-direction: column;
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 24px;
-    color: #000000;
-    white-space: nowrap;
-}
-
-/* Reserves the bold width so the row doesn't shift when the active item changes. */
-.home-sections a::after {
-    content: attr(data-label);
-    height: 0;
-    overflow: hidden;
-    visibility: hidden;
-    font-weight: 700;
-}
-
-.home-sections a.active {
-    font-weight: 700;
-}
-
-.home-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 326fr) minmax(0, 1014fr);
-    gap: 20px;
-    align-items: start;
-    padding-bottom: 40px;
-}
-
-.home-intro {
-    position: sticky;
-    top: var(--sticky-top);
-    max-height: calc(100vh - var(--sticky-top) - 20px);
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+.home-title {
+    margin: 12px 0 0;
+    font-family: 'Asap Condensed', 'Arial Narrow', sans-serif;
+    font-size: clamp(44px, 11vw, 120px);
+    font-weight: 800;
+    line-height: 0.834;
+    letter-spacing: 0;
+    text-align: center;
+    color: #e1549a;
 }
 
 .home-bio {
+    align-self: stretch;
+    margin: 20px 0 0;
     font-size: 16px;
     font-weight: 700;
     line-height: 24px;
     color: #2e404d;
-    margin: 0;
+}
+
+.case-studies {
+    margin-top: 190px;
+}
+
+.case-studies-title {
+    margin: 0 0 24px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    text-align: center;
+    color: #e1549a;
+}
+
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.case-card {
+    display: block;
+    color: inherit;
+}
+
+.case-card:focus-visible {
+    outline: 3px solid #4b96ff;
+    outline-offset: 3px;
+}
+
+.case-card .tile-media {
+    display: block;
+    position: relative;
+    inset: auto;
+    aspect-ratio: 570 / 380;
+    border-radius: 20px;
+}
+
+.case-card:hover .tile-hover,
+.case-card:focus-visible .tile-hover {
+    opacity: 1;
+}
+
+.case-card-title {
+    display: block;
+    margin-top: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #000000;
+}
+
+.home-footer {
+    margin-top: 100px;
+    padding: 110px 0 60px;
+    border-top: 1px solid #000000;
+}
+
+.home-footer > * {
+    max-width: 1160px;
+    margin-inline: auto;
+}
+
+.home-footer-label {
+    margin-block: 0 20px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.home-footer .home-social {
+    justify-content: flex-start;
+}
+
+.home-footer .work-connect a,
+.home-footer .work-connect img {
+    width: 24px;
+    height: 24px;
+    flex-basis: 24px;
 }
 
 .home-collages {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    max-width: 1014px;
+    margin: 100px auto 0;
 }
 
 .collage {
@@ -824,7 +860,6 @@ body.dark-mode .filter-menu li.active {
     container-type: inline-size;
     /* Opaque backdrop so the Ticket Wala logo's difference blend matches Figma. */
     background: var(--page-bg, #ffffff);
-    scroll-margin-top: var(--sticky-top);
 }
 
 .collage--pd { --H: 789; }
@@ -1014,8 +1049,7 @@ body.dark-mode .skill-tag {
 .tile--tsw { --x: 527; --y: 349; --w: 319; --h: 350; }
 .tile--sma-cur { --x: 192; --y: 445; --w: 315; --h: 315; }
 
-body.dark-mode .collage-title,
-body.dark-mode .home-sections a {
+body.dark-mode .collage-title {
     color: #ffffff;
 }
 
@@ -1023,40 +1057,23 @@ body.dark-mode .home-bio {
     color: #b0b0b0;
 }
 
-body.dark-mode .tile-title {
+body.dark-mode .tile-title,
+body.dark-mode .case-card-title,
+body.dark-mode .home-footer-label {
     color: #e0e0e0;
 }
 
-@media (max-width: 1024px) {
-    .home-layout {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 32px;
-    }
-
-    .home-intro {
-        position: static;
-        max-height: none;
-        display: grid;
-        grid-template-columns: minmax(0, 1fr);
-        row-gap: 20px;
-    }
-
-    .home-sections { gap: 24px; }
+body.dark-mode .home-footer {
+    border-top-color: #ffffff;
 }
 
 @media (max-width: 600px) {
-    .home-main { --sticky-top: 100px; }
-
-    .home-bar {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 12px;
-    }
-
-    .home-intro {
-        display: flex;
-        flex-direction: column;
-    }
+    .home-hero { padding-top: 48px; }
+    .case-studies { margin-top: 80px; }
+    .case-grid { grid-template-columns: minmax(0, 1fr); }
+    .case-card .tile-media { border-radius: 16px; }
+    .home-collages { margin-top: 60px; }
+    .home-footer { margin-top: 60px; padding-top: 60px; }
 
     .collage {
         aspect-ratio: auto;

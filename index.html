@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Talha Ahmed Kehar | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap+Condensed:wght@800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="config.js" defer></script>
     <script src="lightbox.js?v=3" defer></script>
@@ -15,135 +18,131 @@
         <header class="navbar" data-component="header" data-active="work"></header>
 
         <main class="home-main">
-            <div class="home-bar">
-                <div class="work-connect home-social">
-                    <a href="https://www.linkedin.com/in/talha-kehar-8a89ba120/" target="_blank" rel="noopener" aria-label="LinkedIn">
-                        <img src="Assets/Icons/Linkedin.png" alt="">
+            <section class="home-hero" aria-label="Introduction">
+                <img class="home-portrait" src="Assets/daf0863b-4eda-4aaf-94f7-bd00fb6c83ce.png" alt="Portrait of Talha Ahmed Kehar smiling, wearing glasses" width="206" height="200" srcset="Assets/Home/Portrait_412.png 412w, Assets/daf0863b-4eda-4aaf-94f7-bd00fb6c83ce.png 1204w" sizes="206px">
+                <h1 class="home-title">Product Designer</h1>
+                <p class="home-bio">Building experiences that empower users through automation, secure through decentralized data structures, and delight through play and novelty. Over six years of experience in taking B2C and B2B SaaS products from research to launch. I focus on creating measurable impact and am seeking jobs that prioritize people, systems, and processes.</p>
+            </section>
+
+            <section class="case-studies" aria-labelledby="case-studies-title">
+                <h2 class="case-studies-title" id="case-studies-title">Selected Case Studies</h2>
+                <div class="case-grid">
+                    <a class="case-card" href="MAN">
+                        <span class="tile-media"><img src="Assets/MAN/MAN_Banner.png" alt="" width="570" height="380"></span>
+                        <span class="case-card-title">AI Notetaker for Field Service Technicians</span>
                     </a>
-                    <a href="#" aria-label="Instagram">
-                        <img src="Assets/Icons/Instagram.svg" alt="">
+                    <a class="case-card" href="OMS">
+                        <span class="tile-media"><img src="Assets/OMS/OMS_Banner.png" alt="" width="570" height="380"></span>
+                        <span class="case-card-title">Sastaticket Order Management System</span>
                     </a>
-                    <a href="mailto:talha.a.kehar@gmail.com" aria-label="Email">
-                        <img src="Assets/Icons/Mail.png" alt="">
+                    <a class="case-card" href="SS">
+                        <span class="tile-media"><img src="Assets/SS/SS_Banner.png" alt="" width="570" height="380"></span>
+                        <span class="case-card-title">Sellorate B2B Retailer App</span>
+                    </a>
+                    <a class="case-card" href="STMS">
+                        <span class="tile-media"><img src="Assets/STMS/STMS_Banner.png" alt="" width="570" height="380"></span>
+                        <span class="case-card-title">Sastaticket Market Segments Research</span>
                     </a>
                 </div>
-                <nav class="home-sections" aria-label="Work sections">
-                    <a href="#product-design" data-label="Product Design" class="active" aria-current="true">Product Design</a>
-                    <a href="#xr-new-media" data-label="XR and New Media">XR and New Media</a>
-                    <a href="#graphic-design" data-label="Graphic Design">Graphic Design</a>
-                    <a href="#curation" data-label="Curation">Curation</a>
-                </nav>
-            </div>
+            </section>
 
-            <div class="home-layout">
-                <aside class="home-intro">
-                    <h1 class="work-role">Product &amp; Experience Designer</h1>
-                    <p class="home-bio">Building experiences that empower users through automation, secure through decentralized data structures, and delight through play and novelty. Over six years of experience in taking B2C and B2B SaaS products from research to launch. I focus on creating measurable impact and am seeking jobs that prioritize people, systems, and processes.</p>
-                </aside>
+            <div class="home-collages">
+                <section class="collage collage--xr" id="xr-new-media" aria-label="XR and New Media">
+                    <h2 class="collage-title">Design new<br>ways of seeing</h2>
+                    <a class="tile tile--eh tile--wide" href="EH" aria-label="The Earth's Heartbeat">
+                        <span class="tile-media"><img src="Assets/EH/EH_Banner.png" alt=""></span>
+                        <span class="tile-title">The Earth's Heartbeat</span>
+                    </a>
+                    <a class="tile tile--sg" href="SG" aria-label="Scales">
+                        <span class="tile-media"><img src="Assets/Scales/Scales_Banner.png" alt=""></span>
+                        <span class="tile-title">Scales</span>
+                    </a>
+                    <a class="tile tile--dk" href="DK" aria-label="Dastaan-e-Karachi">
+                        <span class="tile-media"><img src="Assets/DK/DK_Banner.png" alt=""></span>
+                        <span class="tile-title">Dastaan-e-Karachi</span>
+                    </a>
+                    <a class="tile tile--sma tile--wide" href="SMA" aria-label="Sabeen Mahmud Archive">
+                        <span class="tile-media"><img src="Assets/SMA/SMA_Banner.png" alt=""></span>
+                        <span class="tile-title">Sabeen Mahmud Archive</span>
+                    </a>
+                </section>
 
-                <div class="home-collages">
-                    <section class="collage collage--pd" id="product-design" aria-label="Product Design">
-                        <h2 class="collage-title">Research-led</h2>
-                        <a class="tile tile--man tile--wide" href="MAN" aria-label="AI Notetaker for Field Service Technicians">
-                            <span class="tile-media"><img src="Assets/MAN/MAN_Banner.png" alt=""></span>
-                            <span class="tile-title">AI Notetaker for Field Service Technicians</span>
-                        </a>
-                        <a class="tile tile--ss" href="SS" aria-label="Sellorate B2B Retailer App">
-                            <span class="tile-media"><img src="Assets/SS/SS_Banner.png" alt=""></span>
-                            <span class="tile-title">Sellorate B2B Retailer App</span>
-                        </a>
-                        <a class="tile tile--oms tile--wide" href="OMS" aria-label="Sastaticket Order Management System">
-                            <span class="tile-media"><img src="Assets/OMS/OMS_Banner.png" alt=""></span>
-                            <span class="tile-title">Sastaticket Order Management System</span>
-                        </a>
-                        <a class="tile tile--stms" href="STMS" aria-label="Market Segments Research">
-                            <span class="tile-media"><img src="Assets/STMS/STMS_Banner.png" alt=""></span>
-                            <span class="tile-title">Market Segments Research</span>
-                        </a>
-                    </section>
+                <section class="collage collage--gd" id="graphic-design" aria-label="Graphic Design">
+                    <h2 class="collage-title">Make what<br>matters.</h2>
+                    <button type="button" class="tile tile--mando tile--portrait" aria-label="The Mandalorian" data-lightbox-id="mando">
+                        <span class="tile-media"><img src="Assets/Home/Mandalorian.png" alt=""></span>
+                        <span class="tile-title">The Mandalorian</span>
+                    </button>
+                    <button type="button" class="tile tile--sword" aria-label="Karachi Calligraphy" data-lightbox-id="calligraphy">
+                        <span class="tile-media"><img src="Assets/Karachi Sword-01.png" alt=""></span>
+                        <span class="tile-title">Karachi Calligraphy</span>
+                    </button>
+                    <a class="tile tile--ada tile--wide" href="ADA" aria-label="ADA Magazine">
+                        <span class="tile-media">
+                            <span class="tile-crop tile-crop--1"><img src="Assets/Home/ADA_Cover_1.png" alt=""></span>
+                            <span class="tile-crop tile-crop--2"><img src="Assets/Home/ADA_Cover_2.png" alt=""></span>
+                            <span class="tile-crop tile-crop--3"><img src="Assets/Home/ADA_Cover_3.png" alt=""></span>
+                        </span>
+                        <span class="tile-title">ADA Magazine</span>
+                    </a>
+                    <button type="button" class="tile tile--qor" aria-label="Queen Of Roses" data-lightbox-id="qor">
+                        <span class="tile-media"><img src="Assets/Home/QOR_Portrait.png" alt=""></span>
+                        <span class="tile-title">Queen Of Roses</span>
+                    </button>
+                    <a class="tile tile--tw" href="TW" aria-label="Ticket Wala Identity Design">
+                        <span class="tile-media"><img src="Assets/Home/TW_Logo.png" alt=""></span>
+                        <span class="tile-title">Ticket Wala Identity Design</span>
+                    </a>
+                    <button type="button" class="tile tile--se" aria-label="Snake Eyes" data-lightbox-id="se">
+                        <span class="tile-media"><img src="Assets/SE/SE_Banner.png" alt=""></span>
+                        <span class="tile-title">Snake Eyes</span>
+                    </button>
+                    <button type="button" class="tile tile--su" aria-label="Speak Up" data-lightbox-id="su">
+                        <span class="tile-media"><img src="Assets/SU/SU_Banner.png" alt=""></span>
+                        <span class="tile-title">Speak Up</span>
+                    </button>
+                    <button type="button" class="tile tile--stg tile--portrait" aria-label="The Stained Glass Window" data-lightbox-id="stg">
+                        <span class="tile-media"><img src="Assets/STG/STG_Banner.png" alt=""></span>
+                        <span class="tile-title">The Stained Glass<br>Window</span>
+                    </button>
+                    <button type="button" class="tile tile--nfn tile--portrait" aria-label="No Funeral For Nazia" data-lightbox-id="nfn">
+                        <span class="tile-media"><img src="Assets/NFN/NFFN_Banner.png" alt=""></span>
+                        <span class="tile-title">No Funeral For Nazia</span>
+                    </button>
+                </section>
 
-                    <section class="collage collage--xr" id="xr-new-media" aria-label="XR and New Media">
-                        <h2 class="collage-title">Design new<br>ways of seeing</h2>
-                        <a class="tile tile--eh tile--wide" href="EH" aria-label="The Earth's Heartbeat">
-                            <span class="tile-media"><img src="Assets/EH/EH_Banner.png" alt=""></span>
-                            <span class="tile-title">The Earth's Heartbeat</span>
-                        </a>
-                        <a class="tile tile--sg" href="SG" aria-label="Scales">
-                            <span class="tile-media"><img src="Assets/Scales/Scales_Banner.png" alt=""></span>
-                            <span class="tile-title">Scales</span>
-                        </a>
-                        <a class="tile tile--dk" href="DK" aria-label="Dastaan-e-Karachi">
-                            <span class="tile-media"><img src="Assets/DK/DK_Banner.png" alt=""></span>
-                            <span class="tile-title">Dastaan-e-Karachi</span>
-                        </a>
-                        <a class="tile tile--sma tile--wide" href="SMA" aria-label="Sabeen Mahmud Archive">
-                            <span class="tile-media"><img src="Assets/SMA/SMA_Banner.png" alt=""></span>
-                            <span class="tile-title">Sabeen Mahmud Archive</span>
-                        </a>
-                    </section>
-
-                    <section class="collage collage--gd" id="graphic-design" aria-label="Graphic Design">
-                        <h2 class="collage-title">Make what<br>matters.</h2>
-                        <button type="button" class="tile tile--mando tile--portrait" aria-label="The Mandalorian" data-lightbox-id="mando">
-                            <span class="tile-media"><img src="Assets/Home/Mandalorian.png" alt=""></span>
-                            <span class="tile-title">The Mandalorian</span>
-                        </button>
-                        <button type="button" class="tile tile--sword" aria-label="Karachi Calligraphy" data-lightbox-id="calligraphy">
-                            <span class="tile-media"><img src="Assets/Karachi Sword-01.png" alt=""></span>
-                            <span class="tile-title">Karachi Calligraphy</span>
-                        </button>
-                        <a class="tile tile--ada tile--wide" href="ADA" aria-label="ADA Magazine">
-                            <span class="tile-media">
-                                <span class="tile-crop tile-crop--1"><img src="Assets/Home/ADA_Cover_1.png" alt=""></span>
-                                <span class="tile-crop tile-crop--2"><img src="Assets/Home/ADA_Cover_2.png" alt=""></span>
-                                <span class="tile-crop tile-crop--3"><img src="Assets/Home/ADA_Cover_3.png" alt=""></span>
-                            </span>
-                            <span class="tile-title">ADA Magazine</span>
-                        </a>
-                        <button type="button" class="tile tile--qor" aria-label="Queen Of Roses" data-lightbox-id="qor">
-                            <span class="tile-media"><img src="Assets/Home/QOR_Portrait.png" alt=""></span>
-                            <span class="tile-title">Queen Of Roses</span>
-                        </button>
-                        <a class="tile tile--tw" href="TW" aria-label="Ticket Wala Identity Design">
-                            <span class="tile-media"><img src="Assets/Home/TW_Logo.png" alt=""></span>
-                            <span class="tile-title">Ticket Wala Identity Design</span>
-                        </a>
-                        <button type="button" class="tile tile--se" aria-label="Snake Eyes" data-lightbox-id="se">
-                            <span class="tile-media"><img src="Assets/SE/SE_Banner.png" alt=""></span>
-                            <span class="tile-title">Snake Eyes</span>
-                        </button>
-                        <button type="button" class="tile tile--su" aria-label="Speak Up" data-lightbox-id="su">
-                            <span class="tile-media"><img src="Assets/SU/SU_Banner.png" alt=""></span>
-                            <span class="tile-title">Speak Up</span>
-                        </button>
-                        <button type="button" class="tile tile--stg tile--portrait" aria-label="The Stained Glass Window" data-lightbox-id="stg">
-                            <span class="tile-media"><img src="Assets/STG/STG_Banner.png" alt=""></span>
-                            <span class="tile-title">The Stained Glass<br>Window</span>
-                        </button>
-                        <button type="button" class="tile tile--nfn tile--portrait" aria-label="No Funeral For Nazia" data-lightbox-id="nfn">
-                            <span class="tile-media"><img src="Assets/NFN/NFFN_Banner.png" alt=""></span>
-                            <span class="tile-title">No Funeral For Nazia</span>
-                        </button>
-                    </section>
-
-                    <section class="collage collage--cur" id="curation" aria-label="Curation">
-                        <h2 class="collage-title">Create<br>Discourse</h2>
-                        <a class="tile tile--wgtw" href="WGTW" aria-label="Who Gets To Talk About Whom">
-                            <span class="tile-media"><img src="Assets/WGTW/WGTW_Banner.png" alt=""></span>
-                            <span class="tile-title">Who Gets To Talk About Whom</span>
-                        </a>
-                        <a class="tile tile--tsw" href="TSW" aria-label="Look at the City from here">
-                            <span class="tile-media"><img src="Assets/TSW/TSW_Banner.png" alt=""></span>
-                            <span class="tile-title">Look at the City from here</span>
-                        </a>
-                        <a class="tile tile--sma-cur" href="SMA" aria-label="Sabeen Mahmud Archive">
-                            <span class="tile-media"><img src="Assets/SMA/SMA_Banner_2.png" alt=""></span>
-                            <span class="tile-title">Sabeen Mahmud Archive</span>
-                        </a>
-                    </section>
-                </div>
+                <section class="collage collage--cur" id="curation" aria-label="Curation">
+                    <h2 class="collage-title">Create<br>Discourse</h2>
+                    <a class="tile tile--wgtw" href="WGTW" aria-label="Who Gets To Talk About Whom">
+                        <span class="tile-media"><img src="Assets/WGTW/WGTW_Banner.png" alt=""></span>
+                        <span class="tile-title">Who Gets To Talk About Whom</span>
+                    </a>
+                    <a class="tile tile--tsw" href="TSW" aria-label="Look at the City from here">
+                        <span class="tile-media"><img src="Assets/TSW/TSW_Banner.png" alt=""></span>
+                        <span class="tile-title">Look at the City from here</span>
+                    </a>
+                    <a class="tile tile--sma-cur" href="SMA" aria-label="Sabeen Mahmud Archive">
+                        <span class="tile-media"><img src="Assets/SMA/SMA_Banner_2.png" alt=""></span>
+                        <span class="tile-title">Sabeen Mahmud Archive</span>
+                    </a>
+                </section>
             </div>
         </main>
+
+        <footer class="home-footer">
+            <p class="home-footer-label">Get in touch</p>
+            <div class="work-connect home-social">
+                <a href="https://www.linkedin.com/in/talha-kehar-8a89ba120/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <img src="Assets/Icons/Linkedin.png" alt="">
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <img src="Assets/Icons/Instagram.svg" alt="">
+                </a>
+                <a href="mailto:talha.a.kehar@gmail.com" aria-label="Email">
+                    <img src="Assets/Icons/Mail.png" alt="">
+                </a>
+            </div>
+        </footer>
     </div>
 
     <script>
@@ -194,53 +193,13 @@
                 media.appendChild(hover);
             }
 
-            document.querySelectorAll('.tile[href]').forEach(tile => {
+            document.querySelectorAll('.tile[href], .case-card[href]').forEach(tile => {
                 attachHoverTags(tile, projectKeywords[tile.getAttribute('href')]);
             });
 
             document.querySelectorAll('.tile[data-lightbox-id]').forEach(tile => {
                 attachHoverTags(tile, lightboxHoverKeywords[tile.getAttribute('data-lightbox-id')]);
             });
-
-            const nav = document.querySelector('.home-sections');
-            const links = Array.from(nav.querySelectorAll('a'));
-            const sections = links.map(a => document.querySelector(a.getAttribute('href')));
-            let ticking = false;
-            let activeLink = null;
-
-            function updateActive() {
-                ticking = false;
-                const line = window.innerHeight * 0.35;
-                const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-                let current = sections[0];
-                sections.forEach(section => {
-                    if (section.getBoundingClientRect().top <= line) current = section;
-                });
-                if (atBottom) current = sections[sections.length - 1];
-                links.forEach((a, i) => {
-                    const active = sections[i] === current;
-                    a.classList.toggle('active', active);
-                    if (active) a.setAttribute('aria-current', 'true');
-                    else a.removeAttribute('aria-current');
-                });
-
-                const next = links[sections.indexOf(current)];
-                if (next !== activeLink) {
-                    activeLink = next;
-                    if (nav.scrollWidth > nav.clientWidth) {
-                        const left = next.offsetLeft - nav.offsetLeft - (nav.clientWidth - next.offsetWidth) / 2;
-                        nav.scrollTo({ left, behavior: 'smooth' });
-                    }
-                }
-            }
-
-            window.addEventListener('scroll', () => {
-                if (!ticking) {
-                    ticking = true;
-                    requestAnimationFrame(updateActive);
-                }
-            }, { passive: true });
-            updateActive();
         });
     </script>
 </body>
