@@ -21,7 +21,30 @@
         TSW: { id: 'TSW', title: 'Look at the City from here', href: 'TSW', image: 'Assets/TSW/TSW_Banner.png', category: 'curation' }
     };
 
+    function themeToggleMarkup() {
+        return (
+            '<button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Lights On">' +
+                '<img class="theme-icon-on" src="Assets/Icons/Lights On.svg" alt="" width="24" height="24">' +
+                '<img class="theme-icon-off" src="Assets/Icons/Lights Off.svg" alt="" width="24" height="24">' +
+                '<span class="theme-toggle-label">Lights On</span>' +
+            '</button>'
+        );
+    }
+
+    function homeHeaderMarkup() {
+        return (
+            '<div class="logo"><a href="index">TALHA AHMED KEHAR</a></div>' +
+            '<nav class="nav-links">' +
+                '<a href="#intro" class="nav-tab active" aria-current="true">About</a>' +
+                '<a href="#work" class="nav-tab">Work</a>' +
+                '<a href="resume" class="nav-tab">Resume</a>' +
+                themeToggleMarkup() +
+            '</nav>'
+        );
+    }
+
     function headerMarkup(active) {
+        if (active === 'home') return homeHeaderMarkup();
         var workActive = active !== 'resume';
         var resumeActive = active === 'resume';
         return (
@@ -29,11 +52,7 @@
             '<nav class="nav-links">' +
                 '<a href="index" class="nav-tab' + (workActive ? ' active' : '') + '">Work</a>' +
                 '<a href="resume" class="nav-tab' + (resumeActive ? ' active' : '') + '">Resume</a>' +
-                '<button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Lights On">' +
-                    '<img class="theme-icon-on" src="Assets/Icons/Lights On.svg" alt="" width="24" height="24">' +
-                    '<img class="theme-icon-off" src="Assets/Icons/Lights Off.svg" alt="" width="24" height="24">' +
-                    '<span class="theme-toggle-label">Lights On</span>' +
-                '</button>' +
+                themeToggleMarkup() +
             '</nav>'
         );
     }
