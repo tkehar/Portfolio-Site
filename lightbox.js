@@ -1,96 +1,5 @@
-/* Home / collage lightbox: dimmed overlay, scrollable image stack + meta column (Figma Lightbox Image frames). */
+/* Lightbox: dimmed overlay, scrollable image stack + meta column (Figma Lightbox Image frames). */
 (function () {
-    var ENTRIES = {
-        mando: {
-            title: 'The Mandalorian',
-            subtitle: 'Illustration, 2021',
-            details: [
-                { label: 'Role:', value: 'Illustrator' },
-                { label: 'Year:', value: '2021' }
-            ],
-            skills: 'Illustration · Visual Storytelling',
-            images: ['Assets/The Mandalorian.png']
-        },
-        calligraphy: {
-            title: 'Karachi Calligraphy',
-            subtitle: 'Calligraphy design for a tattoo',
-            details: [
-                { label: 'Year:', value: '2019' }
-            ],
-            skills: 'Calligraphy · Typography',
-            images: ['Assets/Karachi Sword-01.png']
-        },
-        qor: {
-            title: 'Queen of Roses',
-            subtitle: 'Animated illustration',
-            details: [
-                { label: 'Year:', value: '2017' }
-            ],
-            skills: 'Motion Design · Illustration · Visual Storytelling',
-            images: ['Assets/Queen_of_Roses.gif']
-        },
-        se: {
-            title: 'Snake Eyes',
-            subtitle: 'Illustration based on the 2018 election rigging in Pakistan',
-            details: [
-                { label: 'Year:', value: '2023' }
-            ],
-            skills: 'Illustration · Visual Storytelling',
-            images: ['Assets/SE/SE_Banner.png']
-        },
-        su: {
-            title: 'Speak Up',
-            subtitle: 'Brand Identity and Motion Design for a Youth Public-Speaking Program',
-            details: [
-                { label: 'Company:', value: 'Speak Up' },
-                { label: 'Role:', value: 'Graphic Designer' },
-                { label: 'Year:', value: '2018' },
-                { label: 'Team:', value: 'Mahnoor Mahar (Videographer)' }
-            ],
-            summaryTitle: 'Project Summary',
-            summary: 'A public speaking program mentoring children 8 to 12 needed a brand identity that would work on social media. The logo was inspired by what a confident child looks like.\n\nHaving butterflies is often used to refer to a fear of public speaking. We instead used butterflies as a symbol for empowerment. This motif was featured in animated posts for social media.\n\nIn addition to this we produced a promotional video that generated awareness about the program and began enrollment',
-            skillsTitle: 'Skills',
-            skills: 'Brand Identity · Logo Design · Motion Design · Logo Animation · Video Production · Social Media Content · Design for Children',
-            images: [
-                'Assets/SU/Speakup Logo_Color.png',
-                'Assets/SU/Speak Up - branding and style guide-15 1.png',
-                'Assets/SU/Butterfly.png'
-            ]
-        },
-        stg: {
-            title: 'The Stained Glass Window',
-            subtitle: 'Book Cover for a Short-Story Anthology on the Covid-19 pandemic',
-            details: [
-                { label: 'Company:', value: 'Liberty Publishing' },
-                { label: 'Role:', value: 'Graphic Designer' },
-                { label: 'Year:', value: '2020' }
-            ],
-            skills: 'Book Cover Design · Illustration · Concept Development · Visual Storytelling · Typography · Publishing',
-            summaryTitle: 'Project Summary',
-            summary: 'Liberty Publishing needed a cover for a collection of short stories about the Covid-19 pandemic in Pakistan. On the front cover a woman in a face mask gazes out as the background shows different times of day. Three arched windows show the same building across one day, seen from outside looking in, a reversal of life in lockdown.',
-            images: [
-                'Assets/STG/Landing Image.png',
-                'Assets/STG/TSGW_Book Cover-01 1.png'
-            ]
-        },
-        nfn: {
-            title: 'No Funeral For Nazia',
-            subtitle: 'Book Cover Design for a Pakistani Mystery Novel',
-            details: [
-                { label: 'Company:', value: 'Liberty Publishing' },
-                { label: 'Role:', value: 'Graphic Designer' },
-                { label: 'Year:', value: '2023' }
-            ],
-            skills: 'Book Cover Design · Illustration · Concept Development · Visual Storytelling · Typography · Publishing',
-            summaryTitle: 'Project Summary',
-            summary: 'Liberty Publishing needed a cover for a mystery novel set in Karachi. An initial conversation with the author narrowed elements of the story. Stopwatch and spiral pattern to represent hypnosis. Bougainvillea petals are reference to the setting of Karachi.',
-            images: [
-                'Assets/NFN/Landing Image.png',
-                'Assets/NFN/NFN -Book Cover.png'
-            ]
-        }
-    };
-
     var lightbox;
     var galleryEl;
     var metaEl;
@@ -173,7 +82,7 @@
     }
 
     function openEntry(entryOrId) {
-        var entry = typeof entryOrId === 'string' ? ENTRIES[entryOrId] : entryOrId;
+        var entry = entryOrId;
         if (!entry || !lightbox) return;
         renderEntry(entry);
         lightbox.classList.add('open');
@@ -199,11 +108,6 @@
 
     function openFromImage(img, host) {
         var source = host || img;
-        var id = source.getAttribute('data-lightbox-id');
-        if (id && ENTRIES[id]) {
-            openEntry(id);
-            return;
-        }
         openSimple(
             img.src,
             source.getAttribute('data-title') || img.alt,
@@ -242,20 +146,10 @@
             });
         });
 
-        document.querySelectorAll('[data-lightbox-id]').forEach(function (el) {
-            el.addEventListener('click', function (e) {
-                var id = el.getAttribute('data-lightbox-id');
-                if (!ENTRIES[id]) return;
-                e.preventDefault();
-                openEntry(id);
-            });
-        });
-
         window.portfolioLightbox = {
             open: openSimple,
             openEntry: openEntry,
-            close: closeLightbox,
-            entries: ENTRIES
+            close: closeLightbox
         };
     }
 

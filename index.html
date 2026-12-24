@@ -9,124 +9,41 @@
     <link href="https://fonts.googleapis.com/css2?family=Asap+Condensed:wght@800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="config.js" defer></script>
-    <script src="lightbox.js?v=3" defer></script>
 </head>
 <body class="home-page">
     <script src="theme.js"></script>
     <script src="components.js?v=3"></script>
     <div class="container">
-        <header class="navbar" data-component="header" data-active="work"></header>
+        <header class="navbar" data-component="header" data-active="home"></header>
 
         <main class="home-main">
-            <section class="home-hero" aria-label="Introduction">
+            <section class="home-hero" id="intro" aria-label="Introduction">
                 <img class="home-portrait" src="Assets/daf0863b-4eda-4aaf-94f7-bd00fb6c83ce.png" alt="Portrait of Talha Ahmed Kehar smiling, wearing glasses" width="206" height="200" srcset="Assets/Home/Portrait_412.png 412w, Assets/daf0863b-4eda-4aaf-94f7-bd00fb6c83ce.png 1204w" sizes="206px">
                 <h1 class="home-title">Product Designer</h1>
                 <p class="home-bio">Building experiences that empower users through automation, secure through decentralized data structures, and delight through play and novelty. Over six years of experience in taking B2C and B2B SaaS products from research to launch. I focus on creating measurable impact and am seeking jobs that prioritize people, systems, and processes.</p>
             </section>
 
-            <section class="case-studies" aria-labelledby="case-studies-title">
+            <section class="case-studies" id="work" aria-labelledby="case-studies-title">
                 <h2 class="case-studies-title" id="case-studies-title">Selected Case Studies</h2>
                 <div class="case-grid">
-                    <a class="case-card" href="MAN">
-                        <span class="tile-media"><img src="Assets/MAN/MAN_Banner.png" alt="" width="570" height="380"></span>
+                    <a class="case-card case-card--man" href="MAN">
+                        <span class="case-card-media"><img src="Assets/MAN/Landing Image.png" alt="" width="1000" height="1012"></span>
                         <span class="case-card-title">AI Notetaker for Field Service Technicians</span>
                     </a>
-                    <a class="case-card" href="OMS">
-                        <span class="tile-media"><img src="Assets/OMS/OMS_Banner.png" alt="" width="570" height="380"></span>
+                    <a class="case-card case-card--oms" href="OMS">
+                        <span class="case-card-media"><img src="Assets/Home/OMS_Card.jpg" alt="" width="1362" height="1022"></span>
                         <span class="case-card-title">Sastaticket Order Management System</span>
                     </a>
-                    <a class="case-card" href="SS">
-                        <span class="tile-media"><img src="Assets/SS/SS_Banner.png" alt="" width="570" height="380"></span>
+                    <a class="case-card case-card--ss" href="SS">
+                        <span class="case-card-media"><img src="Assets/Home/SS_Card.webp" alt="" width="1036" height="777"></span>
                         <span class="case-card-title">Sellorate B2B Retailer App</span>
                     </a>
-                    <a class="case-card" href="STMS">
-                        <span class="tile-media"><img src="Assets/STMS/STMS_Banner.png" alt="" width="570" height="380"></span>
+                    <a class="case-card case-card--stms" href="STMS">
+                        <span class="case-card-media"><img src="Assets/STMS/STMS_Banner.png" alt="" width="1080" height="1080"></span>
                         <span class="case-card-title">Sastaticket Market Segments Research</span>
                     </a>
                 </div>
             </section>
-
-            <div class="home-collages">
-                <section class="collage collage--xr" id="xr-new-media" aria-label="XR and New Media">
-                    <h2 class="collage-title">Design new<br>ways of seeing</h2>
-                    <a class="tile tile--eh tile--wide" href="EH" aria-label="The Earth's Heartbeat">
-                        <span class="tile-media"><img src="Assets/EH/EH_Banner.png" alt=""></span>
-                        <span class="tile-title">The Earth's Heartbeat</span>
-                    </a>
-                    <a class="tile tile--sg" href="SG" aria-label="Scales">
-                        <span class="tile-media"><img src="Assets/Scales/Scales_Banner.png" alt=""></span>
-                        <span class="tile-title">Scales</span>
-                    </a>
-                    <a class="tile tile--dk" href="DK" aria-label="Dastaan-e-Karachi">
-                        <span class="tile-media"><img src="Assets/DK/DK_Banner.png" alt=""></span>
-                        <span class="tile-title">Dastaan-e-Karachi</span>
-                    </a>
-                    <a class="tile tile--sma tile--wide" href="SMA" aria-label="Sabeen Mahmud Archive">
-                        <span class="tile-media"><img src="Assets/SMA/SMA_Banner.png" alt=""></span>
-                        <span class="tile-title">Sabeen Mahmud Archive</span>
-                    </a>
-                </section>
-
-                <section class="collage collage--gd" id="graphic-design" aria-label="Graphic Design">
-                    <h2 class="collage-title">Make what<br>matters.</h2>
-                    <button type="button" class="tile tile--mando tile--portrait" aria-label="The Mandalorian" data-lightbox-id="mando">
-                        <span class="tile-media"><img src="Assets/Home/Mandalorian.png" alt=""></span>
-                        <span class="tile-title">The Mandalorian</span>
-                    </button>
-                    <button type="button" class="tile tile--sword" aria-label="Karachi Calligraphy" data-lightbox-id="calligraphy">
-                        <span class="tile-media"><img src="Assets/Karachi Sword-01.png" alt=""></span>
-                        <span class="tile-title">Karachi Calligraphy</span>
-                    </button>
-                    <a class="tile tile--ada tile--wide" href="ADA" aria-label="ADA Magazine">
-                        <span class="tile-media">
-                            <span class="tile-crop tile-crop--1"><img src="Assets/Home/ADA_Cover_1.png" alt=""></span>
-                            <span class="tile-crop tile-crop--2"><img src="Assets/Home/ADA_Cover_2.png" alt=""></span>
-                            <span class="tile-crop tile-crop--3"><img src="Assets/Home/ADA_Cover_3.png" alt=""></span>
-                        </span>
-                        <span class="tile-title">ADA Magazine</span>
-                    </a>
-                    <button type="button" class="tile tile--qor" aria-label="Queen Of Roses" data-lightbox-id="qor">
-                        <span class="tile-media"><img src="Assets/Home/QOR_Portrait.png" alt=""></span>
-                        <span class="tile-title">Queen Of Roses</span>
-                    </button>
-                    <a class="tile tile--tw" href="TW" aria-label="Ticket Wala Identity Design">
-                        <span class="tile-media"><img src="Assets/Home/TW_Logo.png" alt=""></span>
-                        <span class="tile-title">Ticket Wala Identity Design</span>
-                    </a>
-                    <button type="button" class="tile tile--se" aria-label="Snake Eyes" data-lightbox-id="se">
-                        <span class="tile-media"><img src="Assets/SE/SE_Banner.png" alt=""></span>
-                        <span class="tile-title">Snake Eyes</span>
-                    </button>
-                    <button type="button" class="tile tile--su" aria-label="Speak Up" data-lightbox-id="su">
-                        <span class="tile-media"><img src="Assets/SU/SU_Banner.png" alt=""></span>
-                        <span class="tile-title">Speak Up</span>
-                    </button>
-                    <button type="button" class="tile tile--stg tile--portrait" aria-label="The Stained Glass Window" data-lightbox-id="stg">
-                        <span class="tile-media"><img src="Assets/STG/STG_Banner.png" alt=""></span>
-                        <span class="tile-title">The Stained Glass<br>Window</span>
-                    </button>
-                    <button type="button" class="tile tile--nfn tile--portrait" aria-label="No Funeral For Nazia" data-lightbox-id="nfn">
-                        <span class="tile-media"><img src="Assets/NFN/NFFN_Banner.png" alt=""></span>
-                        <span class="tile-title">No Funeral For Nazia</span>
-                    </button>
-                </section>
-
-                <section class="collage collage--cur" id="curation" aria-label="Curation">
-                    <h2 class="collage-title">Create<br>Discourse</h2>
-                    <a class="tile tile--wgtw" href="WGTW" aria-label="Who Gets To Talk About Whom">
-                        <span class="tile-media"><img src="Assets/WGTW/WGTW_Banner.png" alt=""></span>
-                        <span class="tile-title">Who Gets To Talk About Whom</span>
-                    </a>
-                    <a class="tile tile--tsw" href="TSW" aria-label="Look at the City from here">
-                        <span class="tile-media"><img src="Assets/TSW/TSW_Banner.png" alt=""></span>
-                        <span class="tile-title">Look at the City from here</span>
-                    </a>
-                    <a class="tile tile--sma-cur" href="SMA" aria-label="Sabeen Mahmud Archive">
-                        <span class="tile-media"><img src="Assets/SMA/SMA_Banner_2.png" alt=""></span>
-                        <span class="tile-title">Sabeen Mahmud Archive</span>
-                    </a>
-                </section>
-            </div>
         </main>
 
         <footer class="home-footer">
@@ -152,54 +69,42 @@
                 MAN: '0→1 · AI product design · Speech-to-text · Journey mapping · Field service · MVP',
                 SS: 'Design system · Component library · B2B e-commerce · Mobile app · Rapid delivery · Design leadership',
                 OMS: 'Internal Tools · Legacy Redesign · User Research · Personas · Stakeholder Workshops · Heatmap Analysis · Information Hierarchy · Design System',
-                STMS: 'Market Segmentation · Quantitative Research · Survey Design · Data Analysis · Personas · Product Strategy',
-                EH: 'immersive installation · Real-time data visualisation · TouchDesigner · Projection mapping · Sound design',
-                SG: 'Game design · Systems design · Serious games · WebXR · Critical design · AI ethics',
-                DK: 'Augmented reality · Unity · Vuforia · Marker-based AR · Location-based AR · Cultural heritage · Motion design',
-                SMA: 'WebXR · A-Frame · Living archive · Information architecture · Stakeholder mapping · Exhibition design',
-                ADA: 'Editorial Design · Print & Digital Layout · Web Design · Art Direction · Typography · Feature Writing & Editing · Event Production · Content Strategy',
-                TW: 'Brand identity · Bilingual typography · Urdu calligraphy · Custom Kufic logotype',
-                WGTW: 'Exhibition Identity · Collateral Design · Web Design · Information Architecture · HTML/CSS · Designing within Constraints',
-                TSW: 'Exhibition design · Curation · Community engagement · Participatory design · Public programming'
+                STMS: 'Market Segmentation · Quantitative Research · Survey Design · Data Analysis · Personas · Product Strategy'
             };
 
-            const lightboxHoverKeywords = {
-                su: 'Brand Identity · Logo Design · Motion Design · Logo Animation · Video Production · Social Media Content · Design for Children',
-                stg: 'Book Cover Design · Illustration · Concept Development · Visual Storytelling · Typography · Publishing',
-                nfn: 'Book Cover Design · Illustration · Concept Development · Visual Storytelling · Typography · Publishing',
-                mando: 'Illustration · Visual Storytelling',
-                calligraphy: 'Calligraphy · Typography',
-                qor: 'Motion Design · Illustration · Visual Storytelling',
-                se: 'Illustration · Visual Storytelling'
-            };
-
-            function skillTagsFromTagline(tagline) {
-                return tagline.split('·').map(s => s.trim().replace(/\.$/, '')).filter(Boolean);
-            }
-
-            function attachHoverTags(tile, tagline) {
-                if (!tagline) return;
-                const media = tile.querySelector('.tile-media');
-                if (!media || media.querySelector('.tile-hover')) return;
+            document.querySelectorAll('.case-card[href]').forEach(card => {
+                const tagline = projectKeywords[card.getAttribute('href')];
+                const media = card.querySelector('.case-card-media');
+                if (!tagline || !media) return;
                 const hover = document.createElement('span');
                 hover.className = 'tile-hover';
                 hover.setAttribute('aria-hidden', 'true');
-                skillTagsFromTagline(tagline).forEach(skill => {
+                tagline.split('·').map(s => s.trim()).filter(Boolean).forEach(skill => {
                     const tag = document.createElement('span');
                     tag.className = 'skill-tag';
                     tag.textContent = skill;
                     hover.appendChild(tag);
                 });
                 media.appendChild(hover);
+            });
+
+            const tabs = document.querySelectorAll('.nav-tab[href^="#"]');
+            const work = document.getElementById('work');
+            let activeHash = '';
+            function updateActive() {
+                const next = work.getBoundingClientRect().top <= window.innerHeight * 0.35 ? '#work' : '#intro';
+                if (next === activeHash) return;
+                activeHash = next;
+                tabs.forEach(tab => {
+                    const active = tab.getAttribute('href') === next;
+                    tab.classList.toggle('active', active);
+                    if (active) tab.setAttribute('aria-current', 'true');
+                    else tab.removeAttribute('aria-current');
+                });
             }
-
-            document.querySelectorAll('.tile[href], .case-card[href]').forEach(tile => {
-                attachHoverTags(tile, projectKeywords[tile.getAttribute('href')]);
-            });
-
-            document.querySelectorAll('.tile[data-lightbox-id]').forEach(tile => {
-                attachHoverTags(tile, lightboxHoverKeywords[tile.getAttribute('data-lightbox-id')]);
-            });
+            window.addEventListener('scroll', updateActive, { passive: true });
+            document.addEventListener('portfolio:header', updateActive);
+            updateActive();
         });
     </script>
 </body>
